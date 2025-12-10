@@ -1,26 +1,39 @@
 {
   "name": "staticguard",
-  "version": "1.0.0",
-  "description": "Client-side password protection for static websites",
+  "version": "1.0.1",
+  "description": "Client-side password protection for static websites with customizable UI",
   "type": "module",
   "main": "dist/staticguard.js",
   "module": "dist/staticguard.js",
   "types": "dist/staticguard.d.ts",
   "bin": {
-    "staticguard-hash": "./src/cli.js"
+    "staticguard-hash": "src/cli.js"
   },
   "scripts": {
     "build": "vite build",
-    "dev": "vite build --watch"
+    "dev": "vite build --watch",
+    "prepublishOnly": "npm run build"
   },
   "keywords": [
     "password-protection",
     "static-site",
+    "client-side-auth",
     "authentication",
-    "client-side"
+    "static-website",
+    "password",
+    "guard",
+    "protection"
   ],
-  "author": "",
+  "author": "Mario Vellandi <mario@vellandi.net>",
   "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/mvellandi/staticguard.git"
+  },
+  "bugs": {
+    "url": "https://github.com/mvellandi/staticguard/issues"
+  },
+  "homepage": "https://github.com/mvellandi/staticguard#readme",
   "devDependencies": {
     "vite": "^5.0.0"
   },
