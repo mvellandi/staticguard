@@ -1,6 +1,6 @@
 {
   "name": "staticguard",
-  "version": "1.0.2",
+  "version": "1.0.3",
   "description": "Client-side password protection for static websites with customizable UI",
   "type": "module",
   "main": "dist/staticguard.js",
