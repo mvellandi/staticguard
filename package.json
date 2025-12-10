@@ -1,0 +1,33 @@
+{
+  "name": "staticguard",
+  "version": "1.0.0",
+  "description": "Client-side password protection for static websites",
+  "type": "module",
+  "main": "dist/staticguard.js",
+  "module": "dist/staticguard.js",
+  "types": "dist/staticguard.d.ts",
+  "bin": {
+    "staticguard-hash": "./src/cli.js"
+  },
+  "scripts": {
+    "build": "vite build",
+    "dev": "vite build --watch"
+  },
+  "keywords": [
+    "password-protection",
+    "static-site",
+    "authentication",
+    "client-side"
+  ],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "vite": "^5.0.0"
+  },
+  "files": [
+    "dist",
+    "src/cli.js",
+    "README.md",
+    "LICENSE"
+  ]
+}
